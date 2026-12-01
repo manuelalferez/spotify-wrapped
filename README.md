@@ -42,6 +42,16 @@ npm run dev
 
 Then open [http://localhost:3000](http://localhost:3000) in your browser to see the application.
 
+## ☁️ Deployment
+
+The app runs fully in the browser, so it is built as a static export (`out/`) and served by Cloudflare Workers static assets at [spotify-wrapped.manuelalferez.com](https://spotify-wrapped.manuelalferez.com). No environment variables or secrets are needed.
+
+Every push to `main` deploys automatically (`.github/workflows/deploy.yml`, using the `CLOUDFLARE_API_TOKEN` and `CLOUDFLARE_ACCOUNT_ID` repository secrets). To deploy by hand:
+
+```bash
+CLOUDFLARE_ACCOUNT_ID=ac40328696a5541f4af4d29417fe6542 npm run deploy
+```
+
 ## 📝 License
 
 This project is licensed under the Non-Commercial License - see the [LICENSE](LICENSE) file for details.
