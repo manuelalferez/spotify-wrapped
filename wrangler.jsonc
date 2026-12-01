@@ -1,0 +1,13 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "spotify-wrapped",
+  "compatibility_date": "2025-11-01",
+  "assets": {
+    "directory": "./out",
+    "not_found_handling": "404-page"
+  },
+  "routes": [
+    { "pattern": "spotify-wrapped.manuelalferez.com", "custom_domain": true }
+  ],
+  "observability": { "enabled": true }
+}
